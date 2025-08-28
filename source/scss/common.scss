@@ -1,0 +1,208 @@
+/*
+  Colors definition
+  
+  #19bc9d - зеленый цвет гос.медицины
+  #25b1d9 - голубой цвет частной медицины
+  
+*/
+:root {
+  --color-background-light: #25b1d9;
+  --color-background-button: #25b1d9;
+  --color-footer: #25b1d9;
+
+  --color-brand-private: #25b1d9;
+  --color-brand-social: #25b1d9;
+
+  --color-body-main: #25b1d9;
+
+  --color-button: #25b1d9;
+  --color-button-hover: rgba(37, 177, 217, 0.3);
+  --color-button-inverted: #fafafa;
+  --color-header-background-default: #fafafa;   /* цвет бэкграунда хедера по умолчанию */
+  --color-header-background-scrolled: #25b1d9;  /* цвет бэкграунда хедера когда страницу проскроллили */
+
+  --color-placeholder: #a2e4fc;
+
+  --color-error-text: red;
+
+  --font-size-menu: 15px;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", Arial, sans-serif;
+  color: var(--color-body-main);
+  font-size: 16px;
+  line-height: 1.55;
+  font-weight: 500;
+  background: url("../images/bg_priv_2023.jpg") 0 0 no-repeat;
+  background-size: cover;
+  background-color: #ffffff;
+  background-attachment: fixed;
+}
+
+.container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.container-fluid {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+li {
+  list-style-type: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+button {
+  font-family: "Montserrat", Arial, sans-serif;
+  border: 0;
+  cursor: pointer;
+}
+
+button,
+input {
+  outline: none;
+}
+
+a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+p {
+  a {
+    color: inherit;
+    text-decoration: underline;
+
+    &:hover {
+      text-decoration: none;
+    }
+  }
+}
+
+.section {
+  padding: 25px 0;
+}
+
+.logo {
+  display: inline-block;
+}
+
+.link {
+  display: inline-block;
+}
+
+.button {
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 700;
+  color: var(--color-button-inverted);
+  text-transform: uppercase;
+  white-space: nowrap;
+  background-color: var(--color-button);
+  padding: 15px 30px;
+  border-radius: 20px;
+
+  &.reversed {
+    color: var(--color-button);
+    background-color: var(--color-button-inverted);
+  }
+}
+
+.h1,
+.h2,
+.h3 {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
+// This is hint style
+.hint {
+  display: inline-block;
+  position: relative;
+
+  &__btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 500;
+    width: 20px;
+    height: 20px;
+    border: 1px solid var(--color-button);
+    border-radius: 50%;
+    transition: all 0.1s linear 0s;
+    cursor: pointer;
+
+    &_active {
+      color: var(--color-button-inverted);
+      background-color: var(--color-button);
+    }
+  }
+
+  &__body {
+    display: none;
+    width: 210px;
+    font-size: 11px;
+    font-weight: 600;
+    background-color: #ffffff;
+    border: 1px solid var(--color-button);
+    padding: 5px 10px;
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 15px);
+    margin-left: 1px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 3px 1px rgba(0, 0, 0, 0.15);
+    transform: translate(-50%, 0);
+    z-index: 10;
+
+    &:before,
+    &:after {
+      display: block;
+      content: '';
+      position: absolute;
+      left: 50%;
+      bottom: -23px;
+      border: 10px solid transparent;
+      border-top: 12px solid var(--color-button);
+      transform: translate(-50%, 0);
+    }
+
+    &:after {
+      bottom: -21px;
+      border-top-color: #ffffff;
+    }
+  }
+}
+

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="Премия" />
+    <meta name="robots" content="nosearch" />
+    <title>Премия</title>
+
+    <%= include('./sections/favicon.html') %>
+
+    <meta property="og:url" content="" />
+    <meta property="og:title" content="" />
+    <meta property="og:description" content="" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="images/og_image.jpg" />
+
+    <link rel="canonical" href="">
+
+    <meta name="format-detection" content="telephone=no" />
+    <meta http-equiv="x-dns-prefetch-control" content="on" />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="_jquery-3.6.0.min.js"></script>
+    <script src="scripts.js"></script>
+
+    <style data-comment="style patches, specific for award"></style>
+</head>
+
+<body>
+
+    <header>
+        <div class="header">
+            <%= include('./sections/navbar.html') %>
+
+            <div class="mobile-menu ____disabled____action-toggle-menu-burger" onclick="$(this).toggleClass(`opened`)">
+                <img src="images/menu.svg" alt="Меню">
+
+                <div class="menu-content">
+                    <%= include('./sections/navbar_nav.html') %>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <%= include('./sections/navbar.html') %>
+        </nav>
+    </header>
+
+    <main>
+        <div class="main-screen">
+            <img class="excellent" src="images/excellent-logo.png" alt="" />
+            <h1>
+                Ежегодная премия гида по новой туристической географии Петербурга —
+                «(От)личный Петербург»
+            </h1>
+            <h2 class="h2_intro">
+                1 этап — выдвижение номинантов
+            </h2>
+        </div>
+
+        <section class="section section_vote form-vote section-content">
+            <div class="container section-content" id="content_container">
+                <div class="section-header">
+                    <h2>Номинации</h2>
+                    <div class="description" id="mod_sub_nomination_header_hint">
+                        <!--Пусто: будет заменено при модификации на каждой стадии-->
+                        <!-- В номинировании мы принимаем одно место в каждой номинации от пользователя.-->
+                    </div>
+                </div>
+                <!-- сюда вкладываются элементы голосования -->
+            </div>
+
+        </section>
+
+        <footer>
+            <div>
+                <img src="images/spb-logo.png" alt="">
+            </div>
+            <p class="footer-description">Проект реализован городским порталом «Фонтанка.ру» и Комитетом по развитию
+                туризма Санкт-Петербурга</p>
+            <div></div>
+        </footer>
+    </main>
+
+    <section class="section_templates" style="display: none">
+        <!-- data-name = id = имя шаблона;
+        id используется для получения содержимого контейнера с шаблоном;
+        шаблоны для NOMINATION & VOTE используются в режиме outerHTML
+
+        ПРИМЕЧАНИЕ: ФРОНТЭНД-ДВИЖОК БЕРЕТ ОТСЮДА ИЗ ДИВОВ КОНТЕНТ БЛОКОВ, КАК-ТО ТАМ ЕГО МЕНЯЕТ И ВСТАВЛЯЕТ ВЫШЕ
+        Я ПРИВЕДУ ТОЛЬКО ОДНУ СЕКЦИЮ, ПОТОМУ ЧТО ОСТАЛЬНЫЕ - около-NDA
+
+        -->
+        <!-- {Шаблон стадии INIT -->
+        <%= include('./sections/template_for_INIT.html') %>
+        <!-- } -->
+
+    </section>
+
+    <script src="_jquery-3.6.0.min.js" data-src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+</body>
+
+</html>

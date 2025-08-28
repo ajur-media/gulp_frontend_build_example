@@ -1,0 +1,465 @@
+@media (min-width: 576px) {
+	.container {
+		max-width: 460px;
+	}
+}
+
+@media (min-width: 768px) {
+	.container {
+		max-width: 720px;
+	}
+}
+
+@media (min-width: 992px) {
+	.container {
+		max-width: 960px;
+	}
+}
+
+@media (min-width: 1200px) {
+	.container {
+		max-width: 1170px;
+	}
+}
+
+
+/****************************/
+/* Main Page Mobile styles */
+/**************************/
+@media screen and (max-width: 1200px) {
+	.container-fluid {
+		padding-left: 15px;
+		padding-right: 15px;
+	}
+
+	.header,
+	.menu-intro {
+		height: 120px;
+	}
+
+	.logo_intro {
+		width: 590px;
+	}
+
+	.h1_intro {
+		padding-top: 95px;
+	}
+
+	.intro-description {
+		width: 480px;
+		font-size: 16px;
+		padding-right: 0;
+	}
+
+	.form {
+		width: 100%;
+		max-width: 775px;
+		margin-bottom: 35px;
+
+		.logo {
+			width: 120px;
+		}
+
+		label {
+			font-size: 18px;
+		}
+	}
+}
+
+@media screen and (max-width: 992px) {
+	.header {
+		height: auto;
+		transition: none;
+		transform: none;
+		background-color: var(--color-brand-social);
+		padding: 20px 0;
+
+		.container-fluid {
+			flex-wrap: wrap;
+		}
+
+		&__logo {
+			&-desktop {
+				display: none;
+			}
+
+			&-mobile {
+				display: inline-block;
+			}
+		}
+
+		&__menu-burger {
+			display: block;
+			width: 28px;
+			height: 20px;
+			position: relative;
+			background: none;
+			margin-left: auto;
+			cursor: pointer;
+
+			span {
+				display: block;
+				width: 100%;
+				height: 3px;
+				background-color: #fff;
+				transform: rotate(0deg);
+				transition: .25s ease-in-out;
+				position: absolute;
+				left: 0;
+
+				&:nth-child(1) {
+					top: 0;
+				}
+
+				&:nth-child(2),
+				&:nth-child(3) {
+					top: 8px;
+				}
+
+				&:nth-child(4) {
+					top: 16px;
+				}
+			}
+
+			&_opened {
+				span {
+					&:nth-child(1) {
+						top: 8px;
+						width: 0%;
+						left: 50%;
+					}
+
+					&:nth-child(2) {
+						transform: rotate(45deg);
+					}
+
+					&:nth-child(3) {
+						transform: rotate(-45deg);
+					}
+
+					&:nth-child(4) {
+						top: 8px;
+						width: 0%;
+						left: 50%;
+					}
+				}
+			}
+		}
+
+		&__button.reversed {
+			color: #ffffff;
+			background-color: var(--color-brand-social);
+		}
+	}
+
+	.main-menu {
+		width: 100%;
+		display: none;
+		flex-direction: column;
+		align-items: center;
+		background-color: #eff1ef;
+		padding: 45px 15px 35px;
+		position: absolute;
+		top: 100%;
+		left: 0;
+		right: 0;
+
+		&_is-visible {
+			display: flex;
+		}
+	}
+
+	.header__logo {
+		margin-right: 0;
+		margin-bottom: 60px;
+	}
+
+	.nav {
+		margin-right: 0;
+		margin-bottom: 60px;
+
+		&__list {
+			flex-direction: column;
+		}
+
+		&__li {
+			padding: 0;
+
+			+ .nav__li {
+				margin-top: 10px;
+			}
+
+			a {
+				font-size: 14px;
+				color: #68866c;
+			}
+		}
+	}
+
+	.section_intro {
+		.container-fluid {
+			display: none;
+		}
+
+		.container {
+			padding-top: 160px;
+		}
+	}
+
+	.h1_intro {
+		width: 190px;
+		font-size: 22px;
+		padding-top: 60px;
+		margin-right: 15px;
+	}
+
+	.logo_intro {
+		width: 350px;
+	}
+
+	.intro-description_wrapper {
+		margin-top: 20px;
+	}
+
+	.intro-description {
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	.section_authorization {
+		.wrapper {
+			width: 100%;
+		}
+	}
+
+	.h2_authorization {
+		font-size: 14px;
+		padding: 20px 40px;
+	}
+
+	.condition {
+		padding: 40px 40px 0;
+	}
+
+	.h2_conditions {
+		font-size: 14px;
+		padding: 20px 40px;
+
+		span {
+			font-size: 16px;
+			line-height: 1.3;
+			margin-right: 10px;
+			padding-top: 5px;
+		}
+	}
+
+	.section_conditions .condition {
+		padding: 20px 40px;
+	}
+
+	.footer {
+		.container {
+			width: 100%;
+		}
+
+		.nav {
+			margin-bottom: 0;
+
+			&__li {
+				margin: 0;
+
+				a {
+					color: #ffffff;
+				}
+			}
+		}
+	}
+}
+
+
+@media screen and (max-width: 768px) {
+	body {
+		font-size: 18px;
+	}
+
+	.container {
+		padding-left: 10px;
+		padding-right: 10px;
+	}
+
+	.section_intro {
+		.container {
+			flex-direction: column;
+		}
+	}
+
+	.logo_intro {
+		width: 410px;
+		order: 1;
+	}
+
+	.h1_intro {
+		order: 2;
+		padding-top: 10px;
+		margin-right: 0;
+		margin-left: auto;
+	}
+
+	.intro-description_wrapper {
+		order: 3;
+	}
+
+	.form {
+		flex-direction: column-reverse;
+		align-items: center;
+
+		.logo {
+			width: 200px;
+			margin-bottom: 30px;
+		}
+
+		form {
+			width: 100%;
+			margin-left: 0;
+			margin-right: 0;
+			margin-bottom: 30px;
+		}
+	}
+
+	.h2_conditions {
+		flex-direction: column;
+
+		span {
+			text-align: center;
+			margin-right: 0;
+			padding-top: 0;
+			margin-bottom: 10px;
+
+			br {
+				display: none;
+			}
+		}
+	}
+
+	.footer {
+		.nav {
+			flex-direction: column;
+		}
+	}
+}
+
+
+@media screen and (max-width: 576px) {
+	.logo_intro {
+		width: 320px;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	.h1_intro {
+		width: 300px;
+		padding-top: 25px;
+		font-size: 29px;
+		margin-right: auto;
+	}
+
+	.intro-description {
+		width: 100%;
+		font-size: 14px;
+	}
+
+	.h2_authorization {
+		font-size: 12px;
+		padding: 20px;
+	}	
+
+	.condition {
+		padding: 30px 15px 0;
+		font-size: 14px;
+	}
+
+	.form {
+		&__button {
+			width: 100%;
+		}
+	}
+
+	.h2_conditions {
+		font-size: 13px;
+		padding: 15px;
+
+		span {
+			font-size: 14px;
+		}
+	}
+
+	.section_conditions .condition {
+		font-size: 14px;
+		padding: 15px;
+	}
+}
+
+
+@media screen and (max-width: 475px) {
+	body {
+		font-size: 16px;
+	}
+
+	.container {
+		padding-left: 15px;
+		padding-right: 15px;
+	}
+
+	.section_intro {
+		padding-bottom: 60px;
+
+		.container {
+			padding-top: 75px;
+		}
+	}
+
+	.logo_intro {
+		width: 290px;
+	}
+
+	.label-wrapper {
+		flex-direction: row-reverse;
+		justify-content: flex-end;
+	}
+
+	.form label {
+		font-size: 16px;
+		margin-right: 0;
+		margin-left: 10px;
+	}
+
+	.hint {
+		margin-left: 5px;
+
+		&__body {
+			left: -10px;
+			transform: none;
+			margin-left: 0;
+
+			&:after,
+			&:before {
+				left: 10px;
+				transform: none;
+			}
+		}
+	}
+
+	.footer {
+		p {
+			font-size: 13px;
+		}
+
+		.organizators__logo {
+			margin-left: 5px;
+			margin-right: 5px;
+		}
+	}
+}
+/***********************************/
+/* End of Main Page Mobile styles */
+/*********************************/
